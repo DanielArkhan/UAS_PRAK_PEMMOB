@@ -1,29 +1,29 @@
 {
   "expo": {
     "name": "KampusMarket",
-    "slug": "KampusMarket",
+    "slug": "kampusmarket",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FFFFFF"
     },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#FF7A00"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.anonymous.kampusmarket"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "sdkVersion": "54.0.0"
   }
 }
